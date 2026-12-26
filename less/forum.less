@@ -1,0 +1,155 @@
+.UserCard.CoverStudio-hasCover {
+  position: relative;
+
+  > .darkenBackground {
+    position: relative;
+    background: none;
+  }
+}
+
+.CoverStudio-cover {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.CoverStudio-cover-overlay {
+  position: absolute;
+  inset: 0;
+}
+
+body.CoverStudio-overlay-gradient .CoverStudio-cover-overlay {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.08) 0%, rgba(0, 0, 0, 0.28) 55%, rgba(0, 0, 0, 0.62) 100%);
+}
+
+body.CoverStudio-overlay-darken .CoverStudio-cover-overlay {
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.UserCard.Hero.CoverStudio-hasCover {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: var(--CoverStudio-height, 220px);
+
+  @media @phone {
+    min-height: var(--CoverStudio-height-mobile, 160px);
+  }
+}
+
+.UserCard--popover.CoverStudio-hasCover,
+.UserCard--directory.CoverStudio-hasCover {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+.UserCard.Hero {
+  position: relative;
+}
+
+.CoverStudio-changeCover {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 0.85;
+
+  &:hover,
+  &:focus,
+  &:active {
+    color: #fff;
+    background: rgba(0, 0, 0, 0.65);
+    opacity: 1;
+  }
+
+  @media @phone {
+    .Button-label {
+      display: none;
+    }
+
+    .Button-icon {
+      margin: 0;
+    }
+  }
+}
+
+.Avatar.CoverStudio-defaultAvatar {
+  position: relative;
+}
+
+@import './frame.less';
+@import './editor.less';
+
+.CoverStudio-Recent {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+
+  &-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: var(--border-radius);
+    background: var(--control-bg);
+  }
+
+  &-image {
+    position: relative;
+    display: block;
+    aspect-ratio: ~'390 / 215';
+  }
+
+  &-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+
+    .Avatar {
+      --size: 36px;
+      flex-shrink: 0;
+    }
+  }
+
+  &-who {
+    flex: 1;
+    min-width: 0;
+
+    a {
+      display: block;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-weight: bold;
+      color: var(--heading-color);
+    }
+
+    span {
+      font-size: 12px;
+      color: var(--muted-color);
+    }
+  }
+
+  &-state {
+    margin: 20px 0;
+    text-align: center;
+    color: var(--muted-color);
+  }
+}
+
+.fof-file-manager-modal {
+  .Modal-content {
+    overflow: visible;
+
+    &:focus {
+      outline: none;
+    }
+  }
+
+  .fof-modal-buttons .tooltip {
+    display: none;
+  }
+}
