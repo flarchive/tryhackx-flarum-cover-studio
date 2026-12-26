@@ -1,0 +1,20 @@
+<?php
+
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Database\Schema\Builder;
+
+return [
+    'up' => fn () => null,
+
+    'down' => function (Builder $schema) {
+        $schema->table('users', function (Blueprint $table) use ($schema) {
+            if ($schema->hasColumn('users', 'cover_zoom')) {
+                $table->dropColumn('cover_zoom');
+            }
+
+            if ($schema->hasColumn('users', 'avatar_zoom')) {
+                $table->dropColumn('avatar_zoom');
+            }
+        });
+    },
+];
