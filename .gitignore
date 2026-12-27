@@ -1,0 +1,6 @@
+js/node_modules
+js/dist-typings
+vendor
+composer.lock
+tests/integration/tmp
+.phpunit.*

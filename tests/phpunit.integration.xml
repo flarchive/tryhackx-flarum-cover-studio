@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="../vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="../vendor/autoload.php"
+         cacheDirectory=".phpunit.cache"
+         processIsolation="true"
+         colors="true"
+         displayDetailsOnTestsThatTriggerWarnings="true"
+         failOnWarning="false">
+    <testsuites>
+        <testsuite name="Cover Studio integration">
+            <directory suffix="Test.php">./integration</directory>
+            <exclude>./integration/tmp</exclude>
+        </testsuite>
+    </testsuites>
+</phpunit>
