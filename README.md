@@ -2,13 +2,24 @@
 
 > **Read-only archive of released versions of tryhackx/flarum-cover-studio.** Not for installation: use [Packagist](https://packagist.org/packages/tryhackx/flarum-cover-studio) or the [upstream repository](https://github.com/TryHackX/flarum-cover-studio).
 
-**0** versions archived · Latest: [`v2.4.6`](https://github.com/flarchive/tryhackx-flarum-cover-studio/tree/archive/v2.4.6) · License: `MIT` · Flarum: `^2.1`
+**11** versions archived · Latest: [`v2.4.6`](https://github.com/flarchive/tryhackx-flarum-cover-studio/tree/archive/v2.4.6) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v2.0.2` | 2026-07-03 | `^2.0.0-rc.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-cover-studio/tree/archive/v2.0.2) |
+| `v2.1.0` | 2026-07-04 | `^2.0.0-rc.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-cover-studio/tree/archive/v2.1.0) |
+| `v2.2.1` | 2026-07-04 | `^2.0.0-rc.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-cover-studio/tree/archive/v2.2.1) |
+| `v2.3.1` | 2026-10-20 | `^2.0.2` | [Browse](https://github.com/flarchive/tryhackx-flarum-cover-studio/tree/archive/v2.3.1) |
+| `v2.4.0` | 2026-12-26 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-cover-studio/tree/archive/v2.4.0) |
+| `v2.4.1` | 2026-12-26 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-cover-studio/tree/archive/v2.4.1) |
+| `v2.4.2` | 2026-12-26 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-cover-studio/tree/archive/v2.4.2) |
+| `v2.4.3` | 2026-12-27 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-cover-studio/tree/archive/v2.4.3) |
+| `v2.4.4` | 2026-12-27 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-cover-studio/tree/archive/v2.4.4) |
+| `v2.4.5` | 2026-12-28 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-cover-studio/tree/archive/v2.4.5) |
+
+[View all 11 versions](https://github.com/flarchive/tryhackx-flarum-cover-studio/tags)
 
 Catalog entry: [packages/tryhackx-flarum-cover-studio.json](https://github.com/flarchive/archive-index/blob/main/packages/tryhackx-flarum-cover-studio.json)
 
